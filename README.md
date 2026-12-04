@@ -62,11 +62,11 @@ hobbies:
 ### 📚 My daily.dev Bookmarks
 
 <!-- daily.dev BOOKMARKS:START -->
+- [RAG vs. MeMo RAG, clearly explained!](https://daily.dev/posts/flUJHm9af?utm_source=rss&utm_medium=bookmarks&utm_campaign=wjo56eeok4u4apwGPYMmc)
+- [No title](https://daily.dev/posts/ObLOIkkK0?utm_source=rss&utm_medium=bookmarks&utm_campaign=wjo56eeok4u4apwGPYMmc)
+- [Four Programming Languages I&#39;d Bet On for the Future](https://daily.dev/posts/zWYyblYlX?utm_source=rss&utm_medium=bookmarks&utm_campaign=wjo56eeok4u4apwGPYMmc)
+- [Self-hosted software development factory](https://daily.dev/posts/dRdlqogTS?utm_source=rss&utm_medium=bookmarks&utm_campaign=wjo56eeok4u4apwGPYMmc)
 - [davish: a desktop for your Linux servers over plain SSH](https://daily.dev/posts/cybuGbecc?utm_source=rss&utm_medium=bookmarks&utm_campaign=wjo56eeok4u4apwGPYMmc)
-- [DevOps Is Transforming Into an AI Software Factory Approach!](https://daily.dev/posts/suswoPRRY?utm_source=rss&utm_medium=bookmarks&utm_campaign=wjo56eeok4u4apwGPYMmc)
-- [Introducing Motion UI](https://daily.dev/posts/AzsyaVrza?utm_source=rss&utm_medium=bookmarks&utm_campaign=wjo56eeok4u4apwGPYMmc)
-- [Liquid Glass, Material 3, And A Lot Of Plumbing](https://daily.dev/posts/bbw5O99qP?utm_source=rss&utm_medium=bookmarks&utm_campaign=wjo56eeok4u4apwGPYMmc)
-- [Why Infrastructure Is the Moat](https://daily.dev/posts/doPVwMcK7?utm_source=rss&utm_medium=bookmarks&utm_campaign=wjo56eeok4u4apwGPYMmc)
 <!-- daily.dev BOOKMARKS:END -->
 
 <br/>
